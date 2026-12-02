@@ -7,10 +7,6 @@ This project focuses on developing an interactive IT Helpdesk & Support Performa
 
 The dashboard analyzes IT support ticket data to monitor ticket status, issue categories, priority levels, support agent performance, resolution time, and customer satisfaction.
 
-## 📊 Dashboard Preview
-
-![IT Support Dashboard](images/dashboard.png)
-
 ## 🎯 Project Objectives
 
 - Monitor overall IT support team performance.
